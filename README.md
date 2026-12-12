@@ -1,51 +1,41 @@
-<h1 align="center">Harshdeep Kahlon</h1>
-
-<p align="center">
-  <b>AI Voice Agents &amp; Automation Engineer</b><br>
-  <sub>Real-time voice · RAG · Workflow orchestration</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/VAPI-000000?style=flat-square" alt="VAPI">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Top%20Rated-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Top Rated on Upwork">
-</p>
-
----
-
-I build voice AI agents that answer on the first ring, and the automation layer that runs behind them — qualifying callers, booking from live calendars, answering from your own documents.
-
-Most voice projects stop at a working demo. The interesting problems start after that: sub-second latency, interruptions mid-sentence, and knowing when the model shouldn't answer at all.
-
+## Hi, I'm Harshdeep 👋
+ 
+**AI Voice Agent & Automation Developer** at [Vavensoft](https://vavensoft.com), based in Mohali, India.
+ 
+I build production voice AI agents that answer calls on the first ring, book from live calendars, and answer from a business's own documents instead of guessing. Behind every call I build the automation that updates the CRM and triggers the follow-up, so the work after the conversation runs itself.
+ 
 ### What I build
-
-🎙️ &nbsp;**Voice agents** — real-time STT → LLM → TTS with barge-in and clean human escalation
-📚 &nbsp;**RAG systems** — answers grounded in your documents, with citations and confidence thresholds
-⚙️ &nbsp;**Automation** — lead capture through pipeline progression, triggered by behaviour not timers
-🧠 &nbsp;**Intelligent decisioning** — LLMs doing the judgement work, not just following fixed branches
-
-### Stack
-
-```
-Voice        VAPI · Retell · ElevenLabs · Deepgram · Twilio
-AI           OpenAI · Claude · LangChain · Multi-agent systems
-Retrieval    RAG pipelines · Vector search · Reranking · Evals
-Automation   n8n · Make · Zapier · GoHighLevel · Webhooks
-Backend      Python · Node.js · REST & GraphQL
-```
-
-### Recent
-
-**Healthcare lead automation** — a clinic losing patients to slow response. Built instant routing, channel separation, and behaviour-triggered nurture.
-
-> Enquiries that sat unanswered for hours now get a reply in **under 60 seconds**.
-
----
-
-<p align="center">
-  <a href="https://upwork.com/freelancers/~0156304df3d72f135d"><b>Hire me on Upwork</b></a> ·
-  <a href="mailto:kahlonharsh145@gmail.com">Email</a> ·
-</p>
+ 
+- **Inbound AI receptionists** for dental and medical clinics, law firms and home service businesses that never send a caller to voicemail
+- **Outbound follow-up agents** that call back leads, confirm appointments and re-engage cold enquiries
+- **RAG knowledge agents** that answer only from your own pricing, policies and FAQs, and hand over to a person when the answer is not there
+- **CRM and lead automation** that captures leads from ads, forms and calls, nurtures them by email and SMS, and moves pipeline stages automatically
+- **AI decisioning** where an LLM classifies enquiries, extracts data from documents and transcripts, and picks the next action, with human review when it is not confident
+- **Generative AI pipelines** on self-hosted models and serverless GPUs
+ 
+### Tech stack
+ 
+**Voice AI** · Vapi · Retell AI · ElevenLabs · Deepgram · Twilio · real-time STT/TTS
+**AI and agents** · OpenAI · Claude · LangChain · multi-agent systems · prompt engineering
+**Retrieval** · RAG pipelines · Pinecone · pgvector · ChromaDB · Weaviate · hybrid search and reranking
+**Automation** · n8n · Make · GoHighLevel · Zapier · webhooks
+**Backend** · Python · Node.js · FastAPI · REST and GraphQL APIs · Supabase · PostgreSQL
+**CRMs** · GoHighLevel · HubSpot · Salesforce · Zoho
+**Generative AI** · ComfyUI · Stable Diffusion · RunPod serverless GPUs
+ 
+### What I have built
+ 
+- **AI front office for roofing companies** · Answers calls 24/7, books inspections, texts new leads within a minute and follows up on estimates.
+- **Real-time voice receptionist for a real estate brokerage** · Twilio, Deepgram, GPT-4o, ElevenLabs and Retell on a low-latency WebSocket pipeline. Answers every call, hands off to agents with full context, and logs each call with a transcript and SMS follow-up.
+- **AI communication system for a commercial roofing business** · Calls through Vapi, texts through Twilio, a multi-tenant pgvector knowledge base and automatic CRM updates.
+- **AI voice sales agent** · Qualifies and scores inbound leads and remembers callers across conversations, using Vapi, Deepgram, ElevenLabs, GPT-4, Claude and vector memory.
+- **Healthcare lead automation** · Enquiries from ads and the website routed by service, nurtured by email and SMS, and booked into clinician calendars with reminders. Replies now go out in under 60 seconds.
+- **Generative AI comic platform** · Self-hosted ComfyUI with Qwen and Stable Diffusion on serverless GPUs, with prompt middleware that keeps characters consistent panel to panel.
+- **Grounded civic AI assistant** · Custom RAG over verified public sources with a real-time safety layer, on FastAPI, React, Flutter and Firebase.
+ 
+### Find me
+ 
+- 💼 Upwork · https://www.upwork.com/freelancers/~0156304df3d72f135d
+- 🔗 LinkedIn · https://www.linkedin.com/in/harshdeep-kahlon-6a387a38b/
+- 🏢 Vavensoft · https://vavensoft.com
+ 
