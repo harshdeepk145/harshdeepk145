@@ -1,4 +1,4 @@
-## Hi, I'm Harshdeep 👋
+## Hi, I'm Harshdeep K 👋
  
 **AI Voice Agent & Automation Developer** at [Vavensoft](https://vavensoft.com), based in Mohali, India.
  
